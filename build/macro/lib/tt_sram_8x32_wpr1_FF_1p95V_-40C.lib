@@ -81,7 +81,7 @@ cell (tt_sram_8x32_wpr1){
     dont_use  : true;
     map_only   : true;
     dont_touch : true;
-    area : 26767.516050000002;
+    area : 28085.260500000004;
 
     pg_pin(vccd1) {
          voltage_name : VCCD1;
@@ -94,9 +94,9 @@ cell (tt_sram_8x32_wpr1){
     }
 
     leakage_power () {
-      value : 0.40537480000000004;
+      value : 0.01559231;
     }
-    cell_leakage_power : 0.40537480000000004;
+    cell_leakage_power : 0.01559231;
     bus(din0){
         bus_type  : data; 
         direction  : input; 
@@ -150,24 +150,24 @@ cell (tt_sram_8x32_wpr1){
             related_pin : "clk0"; 
             timing_type : falling_edge; 
             cell_rise(CELL_TABLE) {
-            values("0.752, 0.927, 1.177",\
-                   "0.784, 0.959, 1.209",\
-                   "0.858, 1.032, 1.283");
+            values("1.197, 1.214, 1.273",\
+                   "1.229, 1.246, 1.305",\
+                   "1.302, 1.319, 1.378");
             }
             cell_fall(CELL_TABLE) {
-            values("0.752, 0.927, 1.177",\
-                   "0.784, 0.959, 1.209",\
-                   "0.858, 1.032, 1.283");
+            values("1.197, 1.214, 1.273",\
+                   "1.229, 1.246, 1.305",\
+                   "1.302, 1.319, 1.378");
             }
             rise_transition(CELL_TABLE) {
-            values("0.036, 0.076, 0.219",\
-                   "0.035, 0.076, 0.219",\
-                   "0.035, 0.076, 0.22");
+            values("0.035, 0.058, 0.145",\
+                   "0.034, 0.058, 0.145",\
+                   "0.035, 0.058, 0.145");
             }
             fall_transition(CELL_TABLE) {
-            values("0.036, 0.076, 0.219",\
-                   "0.035, 0.076, 0.219",\
-                   "0.035, 0.076, 0.22");
+            values("0.035, 0.058, 0.145",\
+                   "0.034, 0.058, 0.145",\
+                   "0.035, 0.058, 0.145");
             }
         }
         }
@@ -316,57 +316,57 @@ cell (tt_sram_8x32_wpr1){
         internal_power(){
             when : "!csb0 & !web0"; 
             rise_power(scalar){
-                values("2.669216e+00");
+                values("1.869394e+00");
             }
             fall_power(scalar){
-                values("3.160517e+00");
+                values("2.237307e+00");
             }
         }
         internal_power(){
             when : "csb0 & !web0"; 
             rise_power(scalar){
-                values("2.038650e+00");
+                values("1.127223e+00");
             }
             fall_power(scalar){
-                values("1.258357e+00");
+                values("9.961901e-01");
             }
         }
         internal_power(){
             when : "!csb0 & web0"; 
             rise_power(scalar){
-                values("2.526015e+00");
+                values("2.150654e+00");
             }
             fall_power(scalar){
-                values("2.457104e+00");
+                values("2.175811e+00");
             }
         }
         internal_power(){
             when : "csb0 & web0"; 
             rise_power(scalar){
-                values("1.176210e+00");
+                values("9.189118e-01");
             }
             fall_power(scalar){
-                values("1.101029e+00");
+                values("1.033051e+00");
             }
         }
         timing(){ 
             timing_type : "min_pulse_width"; 
             related_pin  : clk0; 
             rise_constraint(scalar) {
-                values("1.289"); 
+                values("1.5625"); 
             }
             fall_constraint(scalar) {
-                values("1.289"); 
+                values("1.5625"); 
             }
          }
         timing(){ 
             timing_type : "minimum_period"; 
             related_pin  : clk0; 
             rise_constraint(scalar) {
-                values("2.578"); 
+                values("3.125"); 
             }
             fall_constraint(scalar) {
-                values("2.578"); 
+                values("3.125"); 
             }
          }
     }

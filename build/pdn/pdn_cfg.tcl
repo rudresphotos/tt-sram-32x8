@@ -52,9 +52,11 @@ add_pdn_connect \
 # power pin so the LEF pin is one full-height rectangle, (2) drop 4x4 via3 (M3M4_PR) arrays onto the matching
 # macro ring segment at the macro top and bottom.
 # Macro-local ring geometry from macro/tt_sram_8x32_wpr1.lef (vccd1 outer ring, vssd1 inner ring, met3 parts).
+# Custom StrongARM sense amp with SR output latch: the macro is 189.9 um tall (stock 180.99), so the top ring
+# segments moved up 8.91 um (were VPWR 179.25-180.99, VGND 175.77-177.51; read from the customsa3 LEF).
 set ::rudr_rings {
-    VPWR { {0.0 1.74} {179.25 180.99} }
-    VGND { {3.48 5.22} {175.77 177.51} }
+    VPWR { {0.0 1.74} {188.16 189.9} }
+    VGND { {3.48 5.22} {184.68 186.42} }
 }
 proc rudr_connect_macro {} {
     set block [ord::get_db_block]

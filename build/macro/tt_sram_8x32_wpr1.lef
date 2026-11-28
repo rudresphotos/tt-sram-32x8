@@ -7,7 +7,7 @@ UNITS
 END UNITS
 MACRO tt_sram_8x32_wpr1
    CLASS BLOCK ;
-   SIZE 147.895 BY 180.99 ;
+   SIZE 147.895 BY 189.9 ;
    SYMMETRY X Y R90 ;
    PIN din0[0]
       DIRECTION INPUT ;
@@ -76,56 +76,56 @@ MACRO tt_sram_8x32_wpr1
       DIRECTION INPUT ;
       PORT
          LAYER met3 ;
-         RECT  0.0 121.505 0.38 121.885 ;
+         RECT  0.0 130.415 0.38 130.795 ;
       END
    END addr0[0]
    PIN addr0[1]
       DIRECTION INPUT ;
       PORT
          LAYER met3 ;
-         RECT  0.0 130.005 0.38 130.385 ;
+         RECT  0.0 138.915 0.38 139.295 ;
       END
    END addr0[1]
    PIN addr0[2]
       DIRECTION INPUT ;
       PORT
          LAYER met3 ;
-         RECT  0.0 136.275 0.38 136.655 ;
+         RECT  0.0 144.675 0.38 145.055 ;
       END
    END addr0[2]
    PIN addr0[3]
       DIRECTION INPUT ;
       PORT
          LAYER met4 ;
-         RECT  45.435 180.61 45.815 180.99 ;
+         RECT  45.435 189.52 45.815 189.9 ;
       END
    END addr0[3]
    PIN addr0[4]
       DIRECTION INPUT ;
       PORT
          LAYER met4 ;
-         RECT  44.745 180.61 45.125 180.99 ;
+         RECT  44.745 189.52 45.125 189.9 ;
       END
    END addr0[4]
    PIN addr0[5]
       DIRECTION INPUT ;
       PORT
          LAYER met4 ;
-         RECT  44.0 180.61 44.38 180.99 ;
+         RECT  44.0 189.52 44.38 189.9 ;
       END
    END addr0[5]
    PIN csb0
       DIRECTION INPUT ;
       PORT
          LAYER met3 ;
-         RECT  0.0 14.87 0.38 15.25 ;
+         RECT  0.0 23.78 0.38 24.16 ;
       END
    END csb0
    PIN web0
       DIRECTION INPUT ;
       PORT
          LAYER met3 ;
-         RECT  0.0 23.37 0.38 23.75 ;
+         RECT  0.0 32.28 0.38 32.66 ;
       END
    END web0
    PIN clk0
@@ -146,63 +146,63 @@ MACRO tt_sram_8x32_wpr1
       DIRECTION OUTPUT ;
       PORT
          LAYER met3 ;
-         RECT  147.515 46.5 147.895 46.88 ;
+         RECT  147.515 49.765 147.895 50.145 ;
       END
    END dout0[0]
    PIN dout0[1]
       DIRECTION OUTPUT ;
       PORT
          LAYER met3 ;
-         RECT  147.515 47.19 147.895 47.57 ;
+         RECT  147.515 49.075 147.895 49.455 ;
       END
    END dout0[1]
    PIN dout0[2]
       DIRECTION OUTPUT ;
       PORT
          LAYER met3 ;
-         RECT  147.515 47.88 147.895 48.26 ;
+         RECT  147.515 48.385 147.895 48.765 ;
       END
    END dout0[2]
    PIN dout0[3]
       DIRECTION OUTPUT ;
       PORT
          LAYER met3 ;
-         RECT  147.515 53.05 147.895 53.43 ;
+         RECT  147.515 47.695 147.895 48.075 ;
       END
    END dout0[3]
    PIN dout0[4]
       DIRECTION OUTPUT ;
       PORT
          LAYER met3 ;
-         RECT  147.515 48.57 147.895 48.95 ;
+         RECT  147.515 44.135 147.895 44.515 ;
       END
    END dout0[4]
    PIN dout0[5]
       DIRECTION OUTPUT ;
       PORT
          LAYER met3 ;
-         RECT  147.515 52.275 147.895 52.655 ;
+         RECT  147.515 47.005 147.895 47.385 ;
       END
    END dout0[5]
    PIN dout0[6]
       DIRECTION OUTPUT ;
       PORT
          LAYER met3 ;
-         RECT  147.515 49.26 147.895 49.64 ;
+         RECT  147.515 44.825 147.895 45.205 ;
       END
    END dout0[6]
    PIN dout0[7]
       DIRECTION OUTPUT ;
       PORT
          LAYER met3 ;
-         RECT  147.515 49.95 147.895 50.33 ;
+         RECT  147.515 46.315 147.895 46.695 ;
       END
    END dout0[7]
    PIN dout0[8]
       DIRECTION OUTPUT ;
       PORT
          LAYER met3 ;
-         RECT  147.515 50.695 147.895 51.075 ;
+         RECT  147.515 45.57 147.895 45.95 ;
       END
    END dout0[8]
    PIN vccd1
@@ -212,12 +212,12 @@ MACRO tt_sram_8x32_wpr1
       PORT
          LAYER met3 ;
          RECT  0.0 0.0 147.895 1.74 ;
+         LAYER met4 ;
+         RECT  0.0 0.0 1.74 189.9 ;
          LAYER met3 ;
-         RECT  0.0 179.25 147.895 180.99 ;
+         RECT  0.0 188.16 147.895 189.9 ;
          LAYER met4 ;
-         RECT  0.0 0.0 1.74 180.99 ;
-         LAYER met4 ;
-         RECT  146.155 0.0 147.895 180.99 ;
+         RECT  146.155 0.0 147.895 189.9 ;
       END
    END vccd1
    PIN vssd1
@@ -226,54 +226,54 @@ MACRO tt_sram_8x32_wpr1
       SHAPE ABUTMENT ; 
       PORT
          LAYER met3 ;
-         RECT  3.48 175.77 144.415 177.51 ;
-         LAYER met4 ;
-         RECT  142.675 3.48 144.415 177.51 ;
-         LAYER met4 ;
-         RECT  3.48 3.48 5.22 177.51 ;
-         LAYER met3 ;
          RECT  3.48 3.48 144.415 5.22 ;
+         LAYER met4 ;
+         RECT  142.675 3.48 144.415 186.42 ;
+         LAYER met3 ;
+         RECT  3.48 184.68 144.415 186.42 ;
+         LAYER met4 ;
+         RECT  3.48 3.48 5.22 186.42 ;
       END
    END vssd1
    OBS
    LAYER  met1 ;
-      RECT  0.62 0.62 147.275 180.37 ;
+      RECT  0.62 0.62 147.275 189.28 ;
    LAYER  met2 ;
-      RECT  0.62 0.62 147.275 180.37 ;
+      RECT  0.62 0.62 147.275 189.28 ;
    LAYER  met3 ;
-      RECT  0.98 120.905 147.275 122.485 ;
-      RECT  0.62 122.485 0.98 129.405 ;
-      RECT  0.62 130.985 0.98 135.675 ;
-      RECT  0.62 15.85 0.98 22.77 ;
-      RECT  0.62 24.35 0.98 120.905 ;
-      RECT  0.98 45.9 146.915 47.48 ;
-      RECT  0.98 47.48 146.915 120.905 ;
-      RECT  146.915 54.03 147.275 120.905 ;
-      RECT  0.62 2.34 0.98 14.27 ;
-      RECT  146.915 2.34 147.275 45.9 ;
-      RECT  0.62 137.255 0.98 178.65 ;
-      RECT  0.98 122.485 2.88 175.17 ;
-      RECT  0.98 175.17 2.88 178.11 ;
-      RECT  0.98 178.11 2.88 178.65 ;
-      RECT  2.88 122.485 145.015 175.17 ;
-      RECT  2.88 178.11 145.015 178.65 ;
-      RECT  145.015 122.485 147.275 175.17 ;
-      RECT  145.015 175.17 147.275 178.11 ;
-      RECT  145.015 178.11 147.275 178.65 ;
+      RECT  0.98 129.815 147.275 131.395 ;
+      RECT  0.62 131.395 0.98 138.315 ;
+      RECT  0.62 139.895 0.98 144.075 ;
+      RECT  0.62 24.76 0.98 31.68 ;
+      RECT  0.62 33.26 0.98 129.815 ;
+      RECT  0.98 49.165 146.915 50.745 ;
+      RECT  0.98 50.745 146.915 129.815 ;
+      RECT  146.915 50.745 147.275 129.815 ;
+      RECT  0.62 2.34 0.98 23.18 ;
+      RECT  146.915 2.34 147.275 43.535 ;
+      RECT  0.62 145.655 0.98 187.56 ;
       RECT  0.98 2.34 2.88 2.88 ;
       RECT  0.98 2.88 2.88 5.82 ;
-      RECT  0.98 5.82 2.88 45.9 ;
+      RECT  0.98 5.82 2.88 49.165 ;
       RECT  2.88 2.34 145.015 2.88 ;
-      RECT  2.88 5.82 145.015 45.9 ;
+      RECT  2.88 5.82 145.015 49.165 ;
       RECT  145.015 2.34 146.915 2.88 ;
       RECT  145.015 2.88 146.915 5.82 ;
-      RECT  145.015 5.82 146.915 45.9 ;
+      RECT  145.015 5.82 146.915 49.165 ;
+      RECT  0.98 131.395 2.88 184.08 ;
+      RECT  0.98 184.08 2.88 187.02 ;
+      RECT  0.98 187.02 2.88 187.56 ;
+      RECT  2.88 131.395 145.015 184.08 ;
+      RECT  2.88 187.02 145.015 187.56 ;
+      RECT  145.015 131.395 147.275 184.08 ;
+      RECT  145.015 184.08 147.275 187.02 ;
+      RECT  145.015 187.02 147.275 187.56 ;
    LAYER  met4 ;
-      RECT  2.340 2.880 2.880 178.110 ;
-      RECT  2.340 178.110 14.840 180.370 ;
-      RECT  5.820 2.880 14.840 178.110 ;
+      RECT  2.340 2.880 2.880 187.020 ;
+      RECT  2.340 187.020 14.840 189.280 ;
+      RECT  5.820 2.880 14.840 187.020 ;
       RECT  2.340 0.620 14.840 2.880 ;
-      RECT  17.040 0.620 21.210 180.370 ;
+      RECT  17.040 0.620 21.210 189.280 ;
       RECT  23.410 0.620 30.500 0.980 ;
       RECT  32.080 0.620 55.080 0.980 ;
       RECT  56.660 0.620 60.920 0.980 ;
@@ -285,13 +285,13 @@ MACRO tt_sram_8x32_wpr1
       RECT  91.700 0.620 95.960 0.980 ;
       RECT  97.540 0.620 101.800 0.980 ;
       RECT  103.380 0.620 107.640 0.980 ;
-      RECT  23.410 2.880 142.075 178.110 ;
-      RECT  23.410 180.010 43.400 180.370 ;
+      RECT  23.410 2.880 142.075 187.020 ;
+      RECT  23.410 188.920 43.400 189.280 ;
       RECT  23.410 0.980 109.220 2.880 ;
-      RECT  46.415 178.110 145.015 180.370 ;
-      RECT  145.015 2.880 145.555 180.370 ;
+      RECT  46.415 187.020 145.015 189.280 ;
+      RECT  145.015 2.880 145.555 189.280 ;
       RECT  109.220 0.620 145.555 2.880 ;
-      RECT  23.410 178.110 46.415 180.010 ;
+      RECT  23.410 187.020 46.415 188.920 ;
    END
 END    tt_sram_8x32_wpr1
 END    LIBRARY

@@ -1,154 +1,154 @@
-[2026-11-16 22:14:45.068525] WARNING: file globals.py: line 174: Failed to find coverage installation. This can be installed with pip3 install coverage
+[2026-11-27 11:19:29.054232] WARNING: file globals.py: line 174: Failed to find coverage installation. This can be installed with pip3 install coverage
 
-[2026-11-16 22:14:45.170127] [openram.globals/init_openram]: Initializing OpenRAM...
-[2026-11-16 22:14:45.170295] [openram.globals/setup_paths]: OpenRAM source code found in /home/rudr/OpenRAM/compiler
-[2026-11-16 22:14:45.170468] [openram.globals/setup_paths]: Temporary files saved in /tmp/openram_rudr_470_temp/
-[2026-11-16 22:14:45.170682] [openram.globals/read_config]: Configuration file is /home/rudr/OpenRAM/macros/sram_configs/tt_sram_8x32_wpr1_dfix.py
-[2026-11-16 22:14:45.172302] [openram.globals/read_config]: Output saved in /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/
-[2026-11-16 22:14:45.172962] [openram.globals/install_nix]: Bootstrapping toolchain with Nix...
-[2026-11-16 22:14:48.493721] [openram.globals/import_tech]: Tech directory found in /home/rudr/OpenRAM/technology:/home/rudr/OpenRAM/technology
-[2026-11-16 22:14:48.493953] [openram.globals/import_tech]: Adding technology path: /home/rudr/OpenRAM/technology
-[2026-11-16 22:14:48.494132] [openram.globals/import_tech]: Adding technology path: /home/rudr/OpenRAM/technology
-[2026-11-16 22:14:48.507878] [openram.globals/init_paths]: Creating temp directory: /tmp/openram_rudr_470_temp/
-[2026-11-16 22:14:48.726076] [openram.globals/setup_bitcell]: Using bitcell: bitcell_1port
-[2026-11-16 22:14:50.599032] [openram.characterizer/<module>]: Initializing characterizer...
-[2026-11-16 22:14:50.613310] [openram.characterizer/<module>]: Analytical model enabled.
-[2026-11-16 22:14:50.624305] [openram.verify/<module>]: Initializing verify...
-[2026-11-16 22:14:50.634543] [openram.verify/<module>]: Finding DRC/LVS/PEX tools.
-[2026-11-16 22:14:50.644825] [openram.globals/get_tool]: Using DRC: /nix/store/1zcyq032zc3mzhmgs2j3q2rmfrjj5v6b-magic-vlsi-8.3.629/bin/magic
-[2026-11-16 22:14:50.654295] [openram.globals/get_tool]: Using LVS: /nix/store/h3crgmx1w7h86qjpr131igi7p576mp3x-netgen-1.5.318/bin/netgen
-[2026-11-16 22:14:50.666986] [openram.globals/get_tool]: Using PEX: /nix/store/1zcyq032zc3mzhmgs2j3q2rmfrjj5v6b-magic-vlsi-8.3.629/bin/magic
-[2026-11-16 22:14:50.668794] [openram.globals/setup_bitcell]: Using bitcell: bitcell_1port
-[2026-11-16 22:14:50.668854] |==============================================================================|
-[2026-11-16 22:14:50.668887] |=========                      OpenRAM v1.2.50                       =========|
-[2026-11-16 22:14:50.668915] |=========                                                            =========|
-[2026-11-16 22:14:50.668940] |=========               VLSI Design and Automation Lab               =========|
-[2026-11-16 22:14:50.668988] |=========        Computer Science and Engineering Department         =========|
-[2026-11-16 22:14:50.669017] |=========            University of California Santa Cruz             =========|
-[2026-11-16 22:14:50.669041] |=========                                                            =========|
-[2026-11-16 22:14:50.669066] |=========          Usage help: openram-user-group@ucsc.edu           =========|
-[2026-11-16 22:14:50.669091] |========= Development help: https://github.com/VLSIDA/OpenRAM/issues =========|
-[2026-11-16 22:14:50.669115] |=========                See LICENSE for license info                =========|
-[2026-11-16 22:14:50.669138] |==============================================================================|
-[2026-11-16 22:14:50.669170] ** Start: 11/16/2026 22:14:50
-[2026-11-16 22:14:50.669198] Technology: sky130
-[2026-11-16 22:14:50.669223] Total size: 256 bits
-[2026-11-16 22:14:50.669247] Word size: 8
+[2026-11-27 11:19:29.461373] [openram.globals/init_openram]: Initializing OpenRAM...
+[2026-11-27 11:19:29.461615] [openram.globals/setup_paths]: OpenRAM source code found in <openram_sandbox>/compiler
+[2026-11-27 11:19:29.461885] [openram.globals/setup_paths]: Temporary files saved in /tmp/openram_rudr_61781_temp/
+[2026-11-27 11:19:29.462219] [openram.globals/read_config]: Configuration file is <openram_sandbox>/macros/sram_configs/tt_sram_8x32_wpr1.py
+[2026-11-27 11:19:29.463663] [openram.globals/read_config]: Output saved in <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/
+[2026-11-27 11:19:29.475757] [openram.globals/install_nix]: Bootstrapping toolchain with Nix...
+[2026-11-27 11:19:31.406445] [openram.globals/import_tech]: Tech directory found in <openram_sandbox>/technology:/home/rudr/OpenRAM/technology
+[2026-11-27 11:19:31.406832] [openram.globals/import_tech]: Adding technology path: <openram_sandbox>/technology
+[2026-11-27 11:19:31.407145] [openram.globals/import_tech]: Adding technology path: /home/rudr/OpenRAM/technology
+[2026-11-27 11:19:31.422311] [openram.globals/init_paths]: Creating temp directory: /tmp/openram_rudr_61781_temp/
+[2026-11-27 11:19:31.997437] [openram.globals/setup_bitcell]: Using bitcell: bitcell_1port
+[2026-11-27 11:19:38.655063] [openram.characterizer/<module>]: Initializing characterizer...
+[2026-11-27 11:19:38.709533] [openram.characterizer/<module>]: Analytical model enabled.
+[2026-11-27 11:19:38.756187] [openram.verify/<module>]: Initializing verify...
+[2026-11-27 11:19:38.800535] [openram.verify/<module>]: Finding DRC/LVS/PEX tools.
+[2026-11-27 11:19:38.837333] [openram.globals/get_tool]: Using DRC: /nix/store/1zcyq032zc3mzhmgs2j3q2rmfrjj5v6b-magic-vlsi-8.3.629/bin/magic
+[2026-11-27 11:19:38.864402] [openram.globals/get_tool]: Using LVS: /nix/store/h3crgmx1w7h86qjpr131igi7p576mp3x-netgen-1.5.318/bin/netgen
+[2026-11-27 11:19:38.891779] [openram.globals/get_tool]: Using PEX: /nix/store/1zcyq032zc3mzhmgs2j3q2rmfrjj5v6b-magic-vlsi-8.3.629/bin/magic
+[2026-11-27 11:19:38.893556] [openram.globals/setup_bitcell]: Using bitcell: bitcell_1port
+[2026-11-27 11:19:38.893668] |==============================================================================|
+[2026-11-27 11:19:38.893724] |=========                      OpenRAM v1.2.50                       =========|
+[2026-11-27 11:19:38.893771] |=========                                                            =========|
+[2026-11-27 11:19:38.893871] |=========               VLSI Design and Automation Lab               =========|
+[2026-11-27 11:19:38.893938] |=========        Computer Science and Engineering Department         =========|
+[2026-11-27 11:19:38.893987] |=========            University of California Santa Cruz             =========|
+[2026-11-27 11:19:38.894030] |=========                                                            =========|
+[2026-11-27 11:19:38.894072] |=========          Usage help: openram-user-group@ucsc.edu           =========|
+[2026-11-27 11:19:38.894114] |========= Development help: https://github.com/VLSIDA/OpenRAM/issues =========|
+[2026-11-27 11:19:38.894156] |=========                See LICENSE for license info                =========|
+[2026-11-27 11:19:38.894196] |==============================================================================|
+[2026-11-27 11:19:38.894254] ** Start: 11/27/2026 11:19:38
+[2026-11-27 11:19:38.894388] Technology: sky130
+[2026-11-27 11:19:38.894448] Total size: 256 bits
+[2026-11-27 11:19:38.894505] Word size: 8
 Words: 32
 Banks: 1
-[2026-11-16 22:14:50.669272] RW ports: 1
+[2026-11-27 11:19:38.894546] RW ports: 1
 R-only ports: 0
 W-only ports: 0
-[2026-11-16 22:14:50.669296] DRC/LVS/PEX is only run on the top-level design to save run-time (inline_lvsdrc=True to do inline checking).
-[2026-11-16 22:14:50.669319] Characterization is disabled (using analytical delay models) (analytical_delay=False to simulate).
-[2026-11-16 22:14:50.669342] Only generating nominal corner timing.
-[2026-11-16 22:14:50.669375] Words per row: 1
-[2026-11-16 22:14:50.669405] Output files are: 
-[2026-11-16 22:14:50.669429] /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.lvs
-[2026-11-16 22:14:50.669458] /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.sp
-[2026-11-16 22:14:50.669492] /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.v
-[2026-11-16 22:14:50.669516] /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.lib
-[2026-11-16 22:14:50.669539] /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.py
-[2026-11-16 22:14:50.669561] /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.html
-[2026-11-16 22:14:50.669584] /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.log
-[2026-11-16 22:14:50.669606] /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.lef
-[2026-11-16 22:14:50.669630] /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.gds
-[2026-11-16 22:14:50.676477] [openram.sram_config/recompute_sizes]: Recomputing with words per row: 1
-[2026-11-16 22:14:50.676931] [openram.sram_config/recompute_sizes]: Rows: 32 Cols: 8
-[2026-11-16 22:14:50.677284] [openram.sram_config/recompute_sizes]: Row addr size: 6 Col addr size: 0 Bank addr size: 6
-[2026-11-16 22:14:50.677519] [openram.sram_config/compute_sizes]: Set SRAM Words Per Row=1
-[2026-11-16 22:14:50.720023] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_capped_replica_bitcell_array 33 x 9
-[2026-11-16 22:14:50.720483] [openram.modules.capped_replica_bitcell_array/__init__]: Creating tt_sram_8x32_wpr1_capped_replica_bitcell_array 33 x 9 rbls: [1, 0] left_rbl: [0] right_rbl: []
-[2026-11-16 22:14:50.721339] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_replica_bitcell_array 33 x 9
-[2026-11-16 22:14:50.721877] [openram.modules.replica_bitcell_array/__init__]: Creating tt_sram_8x32_wpr1_replica_bitcell_array 33 x 9 rbls: [1, 0] left_rbl: [0] right_rbl: []
-[2026-11-16 22:14:50.722823] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_bitcell_array 33 x 9
-[2026-11-16 22:14:50.723503] [openram.modules.bitcell_array/__init__]: Creating tt_sram_8x32_wpr1_bitcell_array 33 x 9
-[2026-11-16 22:14:50.766637] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_replica_column 34 x 1
-[2026-11-16 22:14:50.787775] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_dummy_array 1 x 9
-[2026-11-16 22:14:50.804621] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_dummy_array_0 1 x 10
-[2026-11-16 22:14:50.809757] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_dummy_array_1 1 x 10
-[2026-11-16 22:14:50.814289] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_dummy_array_2 36 x 1
-[2026-11-16 22:14:50.826953] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_dummy_array_3 36 x 1
-[2026-11-16 22:14:50.858940] [openram.modules.and2_dec/__init__]: Creating and2_dec and2_dec
-[2026-11-16 22:14:50.867064] [openram.modules.and3_dec/__init__]: Creating and3_dec and3_dec
-[2026-11-16 22:14:50.892545] [openram.modules.and4_dec/__init__]: Creating and4_dec and4_dec
-[2026-11-16 22:14:51.005466] [openram.modules.wordline_driver_array/__init__]: Creating tt_sram_8x32_wpr1_wordline_driver_array
-[2026-11-16 22:14:51.006983] [openram.modules.wordline_driver/__init__]: Creating wordline_driver wordline_driver
-[2026-11-16 22:14:51.071151] [openram.modules.and2_dec/__init__]: Creating and2_dec and2_dec_0
-[2026-11-16 22:14:51.101709] [openram.modules.precharge_array/__init__]: Creating tt_sram_8x32_wpr1_precharge_array
-[2026-11-16 22:14:51.116599] [openram.modules.sense_amp_array/__init__]: Creating tt_sram_8x32_wpr1_sense_amp_array
-[2026-11-16 22:14:51.138891] [openram.modules.write_driver_array/__init__]: Creating tt_sram_8x32_wpr1_write_driver_array
-[2026-11-16 22:14:51.209202] [openram.modules.dff_array/__init__]: Creating tt_sram_8x32_wpr1_row_addr_dff rows=6 cols=1
-[2026-11-16 22:14:51.215513] [openram.modules.dff_array/__init__]: Creating tt_sram_8x32_wpr1_data_dff rows=1 cols=9
-[2026-11-16 22:14:51.227114] [openram.modules.dff_array/__init__]: Creating tt_sram_8x32_wpr1_spare_wen_dff rows=1 cols=1
-[2026-11-16 22:14:51.229782] [openram.modules.control_logic_base/__init__]: Creating control_logic_rw
-[2026-11-16 22:14:51.231927] [openram.modules.dff_buf/__init__]: Creating tt_sram_8x32_wpr1_dff_buf
-[2026-11-16 22:14:51.250795] [openram.modules.dff_buf_array/__init__]: Creating tt_sram_8x32_wpr1_dff_buf_array
-[2026-11-16 22:14:51.252464] [openram.modules.dff_buf/__init__]: Creating tt_sram_8x32_wpr1_dff_buf_0
-[2026-11-16 22:14:51.258896] [openram.modules.pand2/__init__]: Creating pand2 pand2
-[2026-11-16 22:14:51.264984] [openram.modules.pdriver/__init__]: creating pdriver pdriver
-[2026-11-16 22:14:51.278315] [openram.modules.pbuf/__init__]: creating pbuf with size of 9
-[2026-11-16 22:14:51.289890] [openram.modules.pdriver/__init__]: creating pdriver pdriver_0
-[2026-11-16 22:14:51.320066] [openram.modules.pdriver/__init__]: creating pdriver pdriver_1
-[2026-11-16 22:14:51.328526] [openram.modules.pand3/__init__]: Creating pand3 pand3
-[2026-11-16 22:14:51.334822] [openram.modules.pdriver/__init__]: creating pdriver pdriver_2
-[2026-11-16 22:14:51.344134] [openram.modules.pand3/__init__]: Creating pand3 pand3_0
-[2026-11-16 22:14:51.345133] [openram.modules.pdriver/__init__]: creating pdriver pdriver_3
-[2026-11-16 22:14:51.350017] [openram.modules.pdriver/__init__]: creating pdriver pdriver_4
-[2026-11-16 22:14:51.354895] [openram.modules.delay_chain/__init__]: creating delay chain [4, 4, 4, 4, 4, 4, 4, 4, 4]
-[2026-11-16 22:14:51.453591] ** Submodules: 0.8 seconds
-[2026-11-16 22:14:51.462888] ** Placement: 0.0 seconds
-[2026-11-16 22:14:54.036410] [openram.base.hierarchy_layout/get_bbox]: Size: 132.935 x 166.03 with perimeter margin 0
-[2026-11-16 22:14:54.063676] [openram.router.router_tech/__init__]: Minimum track width: 0.680
-[2026-11-16 22:14:54.064199] [openram.router.router_tech/__init__]: Minimum track space: 0.300
-[2026-11-16 22:14:54.064678] [openram.router.router_tech/__init__]: Minimum track wire width: 0.380
-[2026-11-16 22:14:54.065073] [openram.router.signal_escape_router/route]: Running signal escape router...
-[2026-11-16 22:14:56.903603] [openram.router.router_tech/__init__]: Minimum track width: 0.680
-[2026-11-16 22:14:56.904009] [openram.router.router_tech/__init__]: Minimum track space: 0.300
-[2026-11-16 22:14:56.904384] [openram.router.router_tech/__init__]: Minimum track wire width: 0.380
-[2026-11-16 22:14:56.904740] [openram.router.supply_router/route]: Running router for vdd and gnd...
-[2026-11-16 22:15:26.770734] ** Routing: 35.3 seconds
-[2026-11-16 22:15:35.539903] [openram.verify.magic/run_drc]: DRC Errors tt_sram_8x32_wpr1	0
-[2026-11-16 22:15:36.560140] [openram.verify.magic/run_lvs]: tt_sram_8x32_wpr1	LVS matches
-[2026-11-16 22:15:36.560297] ** Verification: 9.8 seconds
-[2026-11-16 22:15:36.560429] ** SRAM creation: 45.9 seconds
-[2026-11-16 22:15:36.560515] SP: Writing to /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.sp
-[2026-11-16 22:15:36.580752] [openram.characterizer.functional/__init__]: Random seed for functional simulation: 1794867336580253804
-[2026-11-16 22:15:36.600072] ** Spice writing: 0.0 seconds
-[2026-11-16 22:15:36.600203] DELAY: Writing stimulus...
-[2026-11-16 22:15:36.625201] ERROR: file simulation.py: line 613: Could not find bl net in timing paths.
+[2026-11-27 11:19:38.894589] DRC/LVS/PEX is only run on the top-level design to save run-time (inline_lvsdrc=True to do inline checking).
+[2026-11-27 11:19:38.894632] Characterization is disabled (using analytical delay models) (analytical_delay=False to simulate).
+[2026-11-27 11:19:38.894674] Only generating nominal corner timing.
+[2026-11-27 11:19:38.894784] Words per row: 1
+[2026-11-27 11:19:38.894863] Output files are: 
+[2026-11-27 11:19:38.894993] <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.lvs
+[2026-11-27 11:19:38.895087] <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.sp
+[2026-11-27 11:19:38.895131] <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.v
+[2026-11-27 11:19:38.895169] <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.lib
+[2026-11-27 11:19:38.895207] <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.py
+[2026-11-27 11:19:38.895246] <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.html
+[2026-11-27 11:19:38.895284] <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.log
+[2026-11-27 11:19:38.895323] <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.lef
+[2026-11-27 11:19:38.895360] <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.gds
+[2026-11-27 11:19:38.912243] [openram.sram_config/recompute_sizes]: Recomputing with words per row: 1
+[2026-11-27 11:19:38.912791] [openram.sram_config/recompute_sizes]: Rows: 32 Cols: 8
+[2026-11-27 11:19:38.913339] [openram.sram_config/recompute_sizes]: Row addr size: 6 Col addr size: 0 Bank addr size: 6
+[2026-11-27 11:19:38.913935] [openram.sram_config/compute_sizes]: Set SRAM Words Per Row=1
+[2026-11-27 11:19:39.013023] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_capped_replica_bitcell_array 33 x 9
+[2026-11-27 11:19:39.014974] [openram.modules.capped_replica_bitcell_array/__init__]: Creating tt_sram_8x32_wpr1_capped_replica_bitcell_array 33 x 9 rbls: [1, 0] left_rbl: [0] right_rbl: []
+[2026-11-27 11:19:39.017870] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_replica_bitcell_array 33 x 9
+[2026-11-27 11:19:39.019063] [openram.modules.replica_bitcell_array/__init__]: Creating tt_sram_8x32_wpr1_replica_bitcell_array 33 x 9 rbls: [1, 0] left_rbl: [0] right_rbl: []
+[2026-11-27 11:19:39.023559] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_bitcell_array 33 x 9
+[2026-11-27 11:19:39.025139] [openram.modules.bitcell_array/__init__]: Creating tt_sram_8x32_wpr1_bitcell_array 33 x 9
+[2026-11-27 11:19:39.178646] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_replica_column 34 x 1
+[2026-11-27 11:19:39.220288] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_dummy_array 1 x 9
+[2026-11-27 11:19:39.259717] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_dummy_array_0 1 x 10
+[2026-11-27 11:19:39.269028] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_dummy_array_1 1 x 10
+[2026-11-27 11:19:39.278397] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_dummy_array_2 36 x 1
+[2026-11-27 11:19:39.303877] [openram.modules.bitcell_base_array/__init__]: Creating tt_sram_8x32_wpr1_dummy_array_3 36 x 1
+[2026-11-27 11:19:39.400008] [openram.modules.and2_dec/__init__]: Creating and2_dec and2_dec
+[2026-11-27 11:19:39.419224] [openram.modules.and3_dec/__init__]: Creating and3_dec and3_dec
+[2026-11-27 11:19:39.480240] [openram.modules.and4_dec/__init__]: Creating and4_dec and4_dec
+[2026-11-27 11:19:39.697649] [openram.modules.wordline_driver_array/__init__]: Creating tt_sram_8x32_wpr1_wordline_driver_array
+[2026-11-27 11:19:39.699335] [openram.modules.wordline_driver/__init__]: Creating wordline_driver wordline_driver
+[2026-11-27 11:19:39.817615] [openram.modules.and2_dec/__init__]: Creating and2_dec and2_dec_0
+[2026-11-27 11:19:39.896981] [openram.modules.precharge_array/__init__]: Creating tt_sram_8x32_wpr1_precharge_array
+[2026-11-27 11:19:39.928327] [openram.modules.sense_amp_array/__init__]: Creating tt_sram_8x32_wpr1_sense_amp_array
+[2026-11-27 11:19:39.985500] [openram.modules.write_driver_array/__init__]: Creating tt_sram_8x32_wpr1_write_driver_array
+[2026-11-27 11:19:40.123140] [openram.modules.dff_array/__init__]: Creating tt_sram_8x32_wpr1_row_addr_dff rows=6 cols=1
+[2026-11-27 11:19:40.136709] [openram.modules.dff_array/__init__]: Creating tt_sram_8x32_wpr1_data_dff rows=1 cols=9
+[2026-11-27 11:19:40.149379] [openram.modules.dff_array/__init__]: Creating tt_sram_8x32_wpr1_spare_wen_dff rows=1 cols=1
+[2026-11-27 11:19:40.155348] [openram.modules.control_logic_base/__init__]: Creating control_logic_rw
+[2026-11-27 11:19:40.157142] [openram.modules.dff_buf/__init__]: Creating tt_sram_8x32_wpr1_dff_buf
+[2026-11-27 11:19:40.184821] [openram.modules.dff_buf_array/__init__]: Creating tt_sram_8x32_wpr1_dff_buf_array
+[2026-11-27 11:19:40.186379] [openram.modules.dff_buf/__init__]: Creating tt_sram_8x32_wpr1_dff_buf_0
+[2026-11-27 11:19:40.197358] [openram.modules.pand2/__init__]: Creating pand2 pand2
+[2026-11-27 11:19:40.208245] [openram.modules.pdriver/__init__]: creating pdriver pdriver
+[2026-11-27 11:19:40.227370] [openram.modules.pbuf/__init__]: creating pbuf with size of 9
+[2026-11-27 11:19:40.239976] [openram.modules.pdriver/__init__]: creating pdriver pdriver_0
+[2026-11-27 11:19:40.279091] [openram.modules.pdriver/__init__]: creating pdriver pdriver_1
+[2026-11-27 11:19:40.293960] [openram.modules.pand3/__init__]: Creating pand3 pand3
+[2026-11-27 11:19:40.302712] [openram.modules.pdriver/__init__]: creating pdriver pdriver_2
+[2026-11-27 11:19:40.324118] [openram.modules.pand3/__init__]: Creating pand3 pand3_0
+[2026-11-27 11:19:40.326116] [openram.modules.pdriver/__init__]: creating pdriver pdriver_3
+[2026-11-27 11:19:40.334563] [openram.modules.pdriver/__init__]: creating pdriver pdriver_4
+[2026-11-27 11:19:40.344354] [openram.modules.delay_chain/__init__]: creating delay chain [4, 4, 4, 4, 4, 4, 4, 4, 4]
+[2026-11-27 11:19:40.521435] ** Submodules: 1.6 seconds
+[2026-11-27 11:19:40.542509] ** Placement: 0.0 seconds
+[2026-11-27 11:19:49.097465] [openram.base.hierarchy_layout/get_bbox]: Size: 132.935 x 174.94 with perimeter margin 0
+[2026-11-27 11:19:49.135154] [openram.router.router_tech/__init__]: Minimum track width: 0.680
+[2026-11-27 11:19:49.136046] [openram.router.router_tech/__init__]: Minimum track space: 0.300
+[2026-11-27 11:19:49.136856] [openram.router.router_tech/__init__]: Minimum track wire width: 0.380
+[2026-11-27 11:19:49.137581] [openram.router.signal_escape_router/route]: Running signal escape router...
+[2026-11-27 11:19:58.599359] [openram.router.router_tech/__init__]: Minimum track width: 0.680
+[2026-11-27 11:19:58.600646] [openram.router.router_tech/__init__]: Minimum track space: 0.300
+[2026-11-27 11:19:58.601534] [openram.router.router_tech/__init__]: Minimum track wire width: 0.380
+[2026-11-27 11:19:58.602391] [openram.router.supply_router/route]: Running router for vdd and gnd...
+[2026-11-27 11:21:49.766064] ** Routing: 129.2 seconds
+[2026-11-27 11:22:32.541894] [openram.verify.magic/run_drc]: DRC Errors tt_sram_8x32_wpr1	0
+[2026-11-27 11:22:37.674099] [openram.verify.magic/run_lvs]: tt_sram_8x32_wpr1	LVS matches
+[2026-11-27 11:22:37.674565] ** Verification: 47.8 seconds
+[2026-11-27 11:22:37.674650] ** SRAM creation: 178.8 seconds
+[2026-11-27 11:22:37.674724] SP: Writing to <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.sp
+[2026-11-27 11:22:37.766626] [openram.characterizer.functional/__init__]: Random seed for functional simulation: 1795778557755380461
+[2026-11-27 11:22:37.881722] ** Spice writing: 0.2 seconds
+[2026-11-27 11:22:37.881842] DELAY: Writing stimulus...
+[2026-11-27 11:22:38.032304] ERROR: file simulation.py: line 613: Could not find bl net in timing paths.
 
-[2026-11-16 22:15:36.625571] WARNING: file sram.py: line 134: Skipping delay stimulus: 
+[2026-11-27 11:22:38.033196] WARNING: file sram.py: line 134: Skipping delay stimulus: 
 
-[2026-11-16 22:15:36.625635] ** DELAY: 0.0 seconds
-[2026-11-16 22:15:36.636586] GDS: Writing to /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.gds
-[2026-11-16 22:15:36.723810] ** GDS: 0.1 seconds
-[2026-11-16 22:15:36.723876] LEF: Writing to /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.lef
-[2026-11-16 22:15:36.730268] ** LEF: 0.0 seconds
-[2026-11-16 22:15:36.730334] LVS: Writing to /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.lvs.sp
-[2026-11-16 22:15:36.743905] ** LVS writing: 0.0 seconds
-[2026-11-16 22:15:36.743966] LIB: Characterizing... 
-[2026-11-16 22:15:36.745335] [openram.characterizer.lib/prepare_tables]: Slews: [0.00125 0.005   0.04   ]
-[2026-11-16 22:15:36.746026] [openram.characterizer.lib/prepare_tables]: Loads: [ 1.7225  6.89   27.56  ]
-[2026-11-16 22:15:36.746452] [openram.characterizer.lib/prepare_tables]: self.load_slews : [(np.float64(1.7225), np.float64(0.00125)), (np.float64(6.89), np.float64(0.00125)), (np.float64(27.56), np.float64(0.00125)), (np.float64(1.7225), np.float64(0.005)), (np.float64(6.89), np.float64(0.005)), (np.float64(27.56), np.float64(0.005)), (np.float64(1.7225), np.float64(0.04)), (np.float64(6.89), np.float64(0.04)), (np.float64(27.56), np.float64(0.04))]
-[2026-11-16 22:15:36.746866] [openram.characterizer.lib/characterize_corners]: Characterizing corners: [('TT', 1.8, 25)]
-[2026-11-16 22:15:36.747200] [openram.characterizer.lib/characterize_corners]: Corner: ('TT', 1.8, 25)
-[2026-11-16 22:15:36.747658] [openram.characterizer.lib/characterize_corners]: Writing to /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1_TT_1p8V_25C.lib
-[2026-11-16 22:15:36.755185] ERROR: file simulation.py: line 613: Could not find bl net in timing paths.
+[2026-11-27 11:22:38.033335] ** DELAY: 0.2 seconds
+[2026-11-27 11:22:38.108281] GDS: Writing to <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.gds
+[2026-11-27 11:22:39.274260] ** GDS: 1.2 seconds
+[2026-11-27 11:22:39.274388] LEF: Writing to <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.lef
+[2026-11-27 11:22:39.300234] ** LEF: 0.0 seconds
+[2026-11-27 11:22:39.300351] LVS: Writing to <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.lvs.sp
+[2026-11-27 11:22:39.365475] ** LVS writing: 0.1 seconds
+[2026-11-27 11:22:39.365615] LIB: Characterizing... 
+[2026-11-27 11:22:39.371285] [openram.characterizer.lib/prepare_tables]: Slews: [0.00125 0.005   0.04   ]
+[2026-11-27 11:22:39.372529] [openram.characterizer.lib/prepare_tables]: Loads: [ 1.7225  6.89   27.56  ]
+[2026-11-27 11:22:39.373965] [openram.characterizer.lib/prepare_tables]: self.load_slews : [(np.float64(1.7225), np.float64(0.00125)), (np.float64(6.89), np.float64(0.00125)), (np.float64(27.56), np.float64(0.00125)), (np.float64(1.7225), np.float64(0.005)), (np.float64(6.89), np.float64(0.005)), (np.float64(27.56), np.float64(0.005)), (np.float64(1.7225), np.float64(0.04)), (np.float64(6.89), np.float64(0.04)), (np.float64(27.56), np.float64(0.04))]
+[2026-11-27 11:22:39.374733] [openram.characterizer.lib/characterize_corners]: Characterizing corners: [('TT', 1.8, 25)]
+[2026-11-27 11:22:39.375304] [openram.characterizer.lib/characterize_corners]: Corner: ('TT', 1.8, 25)
+[2026-11-27 11:22:39.376213] [openram.characterizer.lib/characterize_corners]: Writing to <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1_TT_1p8V_25C.lib
+[2026-11-27 11:22:39.396413] ERROR: file simulation.py: line 613: Could not find bl net in timing paths.
 
-[2026-11-16 22:15:36.755659] WARNING: file sram.py: line 195: Skipping lib characterization: 
+[2026-11-27 11:22:39.397050] WARNING: file sram.py: line 195: Skipping lib characterization: 
 
-[2026-11-16 22:15:36.755774] ** Characterization: 0.0 seconds
-[2026-11-16 22:15:36.755903] Config: Writing to /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.py
-[2026-11-16 22:15:36.755942] ** Config: 0.0 seconds
-[2026-11-16 22:15:36.769187] Datasheet: Writing to /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.html
-[2026-11-16 22:15:36.769658] WARNING: file sram.py: line 216: Skipping datasheet: [Errno 2] No such file or directory: '/home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix//datasheet.info'
+[2026-11-27 11:22:39.397273] ** Characterization: 0.0 seconds
+[2026-11-27 11:22:39.398458] Config: Writing to <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.py
+[2026-11-27 11:22:39.398856] ** Config: 0.0 seconds
+[2026-11-27 11:22:39.492055] Datasheet: Writing to <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.html
+[2026-11-27 11:22:39.493055] WARNING: file sram.py: line 216: Skipping datasheet: [Errno 2] No such file or directory: '<openram_sandbox>/macros/macro/tt_sram_8x32_wpr1//datasheet.info'
 
-[2026-11-16 22:15:36.769709] ** Datasheet: 0.0 seconds
-[2026-11-16 22:15:36.769741] Verilog: Writing to /home/rudr/OpenRAM/macros/macro/tt_sram_8x32_wpr1_dfix/tt_sram_8x32_wpr1.v
-[2026-11-16 22:15:36.769914] ** Verilog: 0.0 seconds
-[2026-11-16 22:15:36.770187] [openram.globals/purge_temp]: Purging temp directory: /tmp/openram_rudr_470_temp/
-[2026-11-16 22:15:36.774974] [openram.verify.magic/print_drc_stats]: DRC runs: 1
-[2026-11-16 22:15:36.775182] [openram.verify.magic/print_lvs_stats]: LVS runs: 1
-[2026-11-16 22:15:36.775353] [openram.verify.magic/print_pex_stats]: PEX runs: 0
-[2026-11-16 22:15:36.775394] ** End: 46.1 seconds
+[2026-11-27 11:22:39.493182] ** Datasheet: 0.1 seconds
+[2026-11-27 11:22:39.493249] Verilog: Writing to <openram_sandbox>/macros/macro/tt_sram_8x32_wpr1/tt_sram_8x32_wpr1.v
+[2026-11-27 11:22:39.493844] ** Verilog: 0.0 seconds
+[2026-11-27 11:22:39.494698] [openram.globals/purge_temp]: Purging temp directory: /tmp/openram_rudr_61781_temp/
+[2026-11-27 11:22:39.573946] [openram.verify.magic/print_drc_stats]: DRC runs: 1
+[2026-11-27 11:22:39.574558] [openram.verify.magic/print_lvs_stats]: LVS runs: 1
+[2026-11-27 11:22:39.574951] [openram.verify.magic/print_pex_stats]: PEX runs: 0
+[2026-11-27 11:22:39.575094] ** End: 180.7 seconds
