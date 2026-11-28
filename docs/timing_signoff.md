@@ -1,6 +1,55 @@
 # Timing sign-off: tt_um_rudresphotos_sram (TT SKY130, 1x2 tile, TTSKY26e)
 
-Status: **Timing MET at all 9 corners (setup and hold) for the current macro** (try9 macro + Rudr's dummy-cell fix
+**Current tile: macro with the custom StrongARM sense amp (v3, SR output latch). Its .lib and STA results are in
+section 0.** Sections 1-8 below are the original sign-off of the stock-sense-amp macro; the method, constraints
+(section 3) and STA set-up (section 4) are the same for both.
+
+## 0. Custom StrongARM sense amp macro (v3)
+
+**.lib** (`build/macro/lib/`, same `flow/characterize.sh` = OpenRAM `sram_char.py`, ngspice-45, on the schematic
+netlist of the v3 macro; `flow/lib_sanity.py` OK at all 3 corners; local run, not CI). The OpenRAM logs in
+`build/macro/lib/char_logs/` are still those of the stock-sense-amp characterization.
+
+| Corner | min period, stock -> v3 | clk0 -> dout0, stock -> v3 | setup / hold |
+|---|---|---|---|
+| TT 1.80 V 25 C | 4.219 -> 4.844 ns (+15 %) | 1.273-2.078 -> 1.940-2.182 ns | identical to stock |
+| SS 1.60 V 100 C | 7.812 -> 9.062 ns (+16 %) | 2.126-3.880 -> 3.745-4.087 ns | identical to stock |
+| FF 1.95 V -40 C | 2.578 -> 3.125 ns (+21 %) | 0.752-1.283 -> 1.197-1.378 ns | identical to stock |
+
+Setup/hold belong to the macro's input flip-flops, which did not change. The min period is longer because of the
+output latch; the tile clock is 40 ns.
+
+**STA** (`flow/sta.sh` on the v3 tile run, LibreLane `OpenROAD.STAPostPNR`, 9 corners, v3 .libs, macro not
+black-boxed; summary in `docs/sta/sta_summary_v3.md`). Slack in ns.
+
+| corner | setup WS | hold WS | max slew vio | max cap vio |
+|---|---|---|---|---|
+| nom_tt_025C_1v80 | 9.405 | 7.616 | 0 | 8 |
+| min_tt_025C_1v80 | 9.429 | 7.628 | 0 | 8 |
+| max_tt_025C_1v80 | 9.387 | 7.605 | 0 | 8 |
+| nom_ss_100C_1v60 | 7.274 | 7.577 | 8 | 8 |
+| min_ss_100C_1v60 | 7.313 | 7.596 | 3 | 8 |
+| max_ss_100C_1v60 | **7.243** | **7.559** | 10 | 8 |
+| nom_ff_n40C_1v95 | 10.278 | 7.651 | 0 | 8 |
+| min_ff_n40C_1v95 | 10.294 | 7.660 | 0 | 8 |
+| max_ff_n40C_1v95 | 10.264 | 7.642 | 0 | 8 |
+
+- **0 setup and 0 hold violations** at every corner (TNS 0).
+- Worst setup: `max_ss_100C_1v60`, `mem/dout0[5]` -> `uo_out[5]`, +7.243 ns (macro clk->dout 4.269 ns at a load of
+  84.5 fF). Worst hold: `max_ss_100C_1v60`, `ui_in[3]` -> `mem/addr0[3]`, +7.559 ns.
+- The same 8 max-capacitance warnings at the `dout0` pins as stock, and up to 10 max-slew warnings (stock 13), for
+  the reason given in section 5.
+- **The larger setup slack (+7.243 vs stock +6.912 ns) does NOT mean v3 is faster.** The tile loads `dout0` with
+  70-85 fF, beyond the largest characterized load (55.12 fF), so STA extrapolates. Inside the tables v3 is slower at
+  every load (SS `cell_rise` 3.745 / 3.78 / 3.906 ns vs stock 2.126 / 2.796 / 3.698 ns at 3.445 / 13.78 / 55.12 fF),
+  but its table is flatter, so its extrapolated delay comes out lower. Setup is met either way, with more than 7 ns
+  of slack.
+- Like the stock .libs, the v3 .libs are from the schematic netlist. On the extracted cell the latch is about 15 %
+  slower, so the v3 clk->dout is probably a little optimistic.
+
+## Stock-sense-amp sign-off (sections 1-8)
+
+Status: **Timing MET at all 9 corners (setup and hold) for the stock-sense-amp macro** (try9 macro + Rudr's dummy-cell fix
 `9f74ef5`, rebuilt in D1). Worst setup slack +6.912 ns, worst hold slack +7.551 ns. Not clean: 8 max-capacitance and up to 13 max-slew
 violations at the macro pins, all at the edge of the characterized .lib range (section 5, 8).
 This is the D4 report for the *current* macro; the final macro (write-timing fix + new sense amp) is not built yet,

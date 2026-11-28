@@ -1,8 +1,9 @@
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg)
 
-# SKY130 SRAM 32x8 (OpenRAM) for Tiny Tapeout
+# SKY130 SRAM 32x8 (OpenRAM, custom StrongARM sense amp) for Tiny Tapeout
 
 - [Read the documentation for project](docs/info.md)
+- [Custom StrongARM sense amp: design and verification](docs/custom_sense_amp.md)
 
 ## What is Tiny Tapeout?
 
@@ -41,8 +42,14 @@ For specifications and instructions, see the [analog specs page](https://tinytap
 
 - `build/macro/`: the OpenRAM 32x8 SRAM (config `tt_sram_8x32_wpr1.py`, OpenRAM with `openram_dnwell_nwell5a.patch`),
   then `tools/fix_implants.py` (implant gap fill for the KLayout FEOL rules); macro LVS re-checked after the fix.
+  The macro is built with the custom StrongARM sense amp (SR output latch) from `sense_amp_strongarm/` installed
+  in place of OpenRAM's stock sense amp; it is 147.895 x 189.9 um (147.895 x 180.99 um with the stock sense amp).
+  See `docs/custom_sense_amp.md`.
 - `build/config.yaml`: LibreLane 3.0.14 run that places the SRAM in the 1x2 tile and routes it to the TT pins.
-- `build/pdn/pdn_cfg.tcl`: power grid = two full-height met4 stripes (VGND, VPWR) that drop via3 onto the SRAM power ring.
+- `build/pdn/pdn_cfg.tcl`: power grid = two full-height met4 stripes (VGND, VPWR) that drop via3 onto the SRAM power ring
+  (top ring segments at the height of the taller custom-sense-amp macro).
+- `sense_amp_strongarm/`: the custom sense amp cell (GDS, Magic layout, netlists, extracted netlist) and its
+  layout generator and check scripts.
 - `build/openram_cells/`: fixed OpenRAM dummy cell `sky130_custom_dummy` (17 Nov 2026). The stock cell has two
   floating transistor gates and sits on every bitline through the replica wordline; one li1 rectangle ties those
   gates to ground. See `build/openram_cells/README.md`.
@@ -62,7 +69,7 @@ This is a joint project.
     netlist has a false wordline race), and use a 0.1 ns time step (1 ns gave false failures at the sf corner).
 - **Rudr Bisht** took the 16x8 baseline to a submittable Tiny Tapeout chip:
   - sizing for the tile: an OpenRAM size sweep (32x8, 64x8, 128x8) against the Tiny Tapeout tile limits; chose 32x8
-    (256 bits, 147.9 x 181.0 um), which fits a 1x2 analog tile;
+    (256 bits, 147.9 x 181.0 um with the stock sense amp), which fits a 1x2 digital tile;
   - layout fixes to pass the SKY130 rules: an OpenRAM deep-nwell patch for nwell.5a, and implant-spacing fixes for the
     KLayout FEOL rules (fill script plus manual implant bridges), with macro LVS re-checked (406 devices, match);
   - Tiny Tapeout integration: top module and pin map (address, write enable, chip select, data in/out), LibreLane
