@@ -6,6 +6,9 @@ like the stock cell; no module, macro or cell was renamed. Cell sources and scri
 
 Every number below comes from an ngspice, Magic, Netgen, OpenRAM or OpenROAD run.
 
+Custom sense amp: Rudr Bisht. The post-layout verification of the macro used Karthik Raj Palleboyina's PEX
+extraction flow and ngspice testbench.
+
 ## Circuit
 
 - **StrongARM:** input pair W=1 / L=0.30 um (gates BL, BR), tail NMOS on EN, NMOS and PMOS cross-coupled pairs, four

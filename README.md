@@ -67,6 +67,8 @@ This is a joint project.
     verification of this 32x8 macro;
   - the rules that made those simulations trustworthy: judge function on the extracted layout only (the schematic
     netlist has a false wordline race), and use a 0.1 ns time step (1 ns gave false failures at the sf corner).
+  - his PEX extraction flow and ngspice testbench were also used for the post-layout verification of the macro
+    with the custom StrongARM sense amp.
 - **Rudr Bisht** took the 16x8 baseline to a submittable Tiny Tapeout chip:
   - sizing for the tile: an OpenRAM size sweep (32x8, 64x8, 128x8) against the Tiny Tapeout tile limits; chose 32x8
     (256 bits, 147.9 x 181.0 um with the stock sense amp), which fits a 1x2 digital tile;
@@ -84,8 +86,10 @@ This is a joint project.
     63/63 runs pass (alias, write-toggle and a 512/512-bit march), worst-case bitline split 1.345 V;
   - sense-amp characterization: benchmarked the stock OpenRAM sense amp across corners and Monte Carlo mismatch
     (it leans towards reading 0 and needs a 100-150 mV split);
-  - custom StrongARM sense amp (in progress): schematic, corner and Monte Carlo bench, and an input-pair sizing study
-    done; layout next.
+  - custom StrongARM sense amp with an SR output latch, used in the chip in place of OpenRAM's stock sense amp:
+    schematic, corner and Monte Carlo bench, input-pair and latch sizing, script-generated layout at the bitcell
+    pitch (DRC 0, LVS match), macro and tile rebuilt (TT precheck passes), and post-layout sign-off: 63/63 PVT
+    runs, 3/3 R+C corners, output-hold and glitch checks, .lib and STA (`docs/custom_sense_amp.md`).
 - **Aaryan Sharma** made the build reproducible and signed off the timing:
   - a one-command CI flow (`make tile`) that regenerates the macro from the OpenRAM config, rebuilds the tile with
     LibreLane, and compares it with the committed GDS;
@@ -104,7 +108,8 @@ and IC tape-out and silicon testing.
 
 - SRAM generated with [OpenRAM](https://github.com/VLSIDA/OpenRAM) (BSD-3-Clause), SKY130 cells from the
   SkyWater PDK and `sky130_fd_bd_sram` (Apache-2.0).
-- OpenRAM baseline flow, PEX extraction and verification testbench: Karthik Raj Palleboyina
+- OpenRAM baseline flow, PEX extraction and verification testbench (also used for the custom sense amp): Karthik Raj Palleboyina
   ([Alphyte161528/SRAM_Design](https://github.com/Alphyte161528/SRAM_Design)).
-- Tile integration, power grid, layout fixes, dummy-cell fix and PVT verification for Tiny Tapeout: Rudr Bisht.
+- Tile integration, power grid, layout fixes, dummy-cell fix, custom StrongARM sense amp and PVT verification for
+  Tiny Tapeout: Rudr Bisht.
 - Reproducible CI build, macro .lib characterization and timing sign-off: Aaryan Sharma.

@@ -40,7 +40,7 @@ None. The RP2040 on the demo board can drive the inputs and read the outputs.
 A joint project.
 
 - **Karthik Raj Palleboyina** started it and built the verified 16x8 OpenRAM baseline it grew from: the OpenRAM flow,
-  the layout extraction and the 7-corner ngspice testbench used to verify this macro
+  the layout extraction and the 7-corner ngspice testbench used to verify this macro (also with the custom sense amp)
   ([Alphyte161528/SRAM_Design](https://github.com/Alphyte161528/SRAM_Design)).
 - **Rudr Bisht** took it to Tiny Tapeout:
   - sized it to 32x8 (256 bits) to fit a 1x2 digital tile, after an OpenRAM size sweep against the tile limits;
@@ -49,7 +49,8 @@ A joint project.
   - passed the local and official Tiny Tapeout prechecks and a 64/64 gate-level test through the TT pins;
   - found and fixed a floating-gate bug in OpenRAM's dummy cell that failed the ff -40 C and sf 25 C corners;
   - verified the fixed macro at 7 process corners x 3 supplies (1.60 / 1.80 / 1.95 V): 63/63 runs pass;
-  - characterized the stock sense amp, and is designing a custom StrongARM sense amp (in progress).
+  - characterized the stock sense amp, and designed the custom StrongARM sense amp with an SR output latch that this
+    chip uses (schematic, sizing, layout, macro and tile rebuild, post-layout sign-off).
 - **Aaryan Sharma** made the build reproducible and signed off the timing: a one-command CI flow that regenerates the
   macro and tile and compares them with the committed GDS, an ngspice-characterized .lib of the macro at TT / SS / FF,
   and OpenSTA sign-off with timing met at all 9 corners.
